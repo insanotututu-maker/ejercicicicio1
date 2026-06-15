@@ -1,0 +1,43 @@
+body{
+    margin:0
+    padding 0;
+    background: color #f1f5f1;
+    font-family: Arial,Arial, Helvetica, sans-serif ;
+}
+.tarjeta-encontrada{
+    width: 320px;
+    background-color: #ffffff;
+    border: 2px;
+    border: 2pc solid #1e3a8a;
+    margin: 40px auto;
+    padding: 25px 15px  20px;
+
+}
+codigo-bus{
+    font-family: 'Courier New', Courier, monospace;
+    color:#ea580c;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.tarjeta-encomiend h1{
+    font-size: 1.4rem;
+    color: #0f172a;
+    text-transform: capitalize;
+    margin-bottom: 0;
+}
+.detalle-paquete{
+    margin-bottom: 15px;
+}
+.alerta-deposito{
+    color: #b91c1c;
+    font-size: 0.8rem;
+    font-style: italic;
+    border-top: 1px dotted #cbd5e1;
+}
+.detalle-paquete p{
+    color: #475569;
+    font-size: 0.95rem;
+    text-align: justify;
+}
